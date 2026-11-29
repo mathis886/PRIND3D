@@ -136,7 +136,7 @@
     <section id="personnalisation">
       <div class="custom">
         <div><div class="eyebrow" style="color:#f3c9df">Votre idée, votre style</div><h2>Une envie particulière ?</h2><p>Vous avez une idée d'objet à imprimer ? Contactez-nous pour discuter d'une création personnalisée.</p></div>
-        <a class="secondary" href="mailto:contact@print3d.be?subject=Demande%20de%20creation%20personnalisee">Demander une création</a>
+        <a class="secondary" href="mailto:co?subject=Demande%20de%20creation%20personnalisee">Demander une création</a>
       </div>
     </section>
 
@@ -151,7 +151,7 @@
     </section>
   </main>
   <footer>
-    <div class="foot"><div><div class="brand" style="color:white">Print<span>3D</span></div><p>Des objets imprimés en 3D, dans la couleur de votre choix.</p></div><div><b>Contact</b><p>Remplacez contact@print3d.be par votre adresse e-mail.</p><p>© <span id="year"></span> Print3D</p></div></div>
+    <div class="foot"><div><div class="brand" style="color:white">Print<span>3D</span></div><p>Des objets imprimés en 3D, dans la couleur de votre choix.</p></div><div><b>Contact</b><p>Remplacez mathigodefroid6@gmail.com par votre adresse e-mail.</p><p>© <span id="year"></span> Print3D</p></div></div>
   </footer>
 
   <div class="overlay" id="cartOverlay">
@@ -246,7 +246,7 @@ document.getElementById("orderForm").addEventListener("submit",e=>{
   const lines=cart.map(x=>{const p=products.find(y=>y.id===x.id);return `- ${p.name} | Couleur : ${x.color} | Quantité : ${x.qty} | ${euro(p.price*x.qty)}`});
   const total=cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);
   const body=`Bonjour,\n\nJe souhaite commander :\n${lines.join("\n")}\n\nTotal estimé : ${euro(total)}\n\nNom : ${name}\nE-mail : ${email}\nMessage : ${message}\n\nMerci !`;
-  window.location.href=`mailto:contact@print3d.be?subject=${encodeURIComponent("Nouvelle commande Print3D")}&body=${encodeURIComponent(body)}`;
+  window.location.href=`mailto:mathigodefroid6@gmail.com?subject=${encodeURIComponent("Nouvelle commande Print3D")}&body=${encodeURIComponent(body)}`;
 });
 document.getElementById("year").textContent=new Date().getFullYear();
 renderProducts();renderCart();
