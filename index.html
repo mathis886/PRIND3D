@@ -246,7 +246,7 @@ document.getElementById("orderForm").addEventListener("submit",e=>{
   const lines=cart.map(x=>{const p=products.find(y=>y.id===x.id);return `- ${p.name} | Couleur : ${x.color} | Quantité : ${x.qty} | ${euro(p.price*x.qty)}`});
   const total=cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);
   const body=`Bonjour,\n\nJe souhaite commander :\n${lines.join("\n")}\n\nTotal estimé : ${euro(total)}\n\nNom : ${name}\nE-mail : ${email}\nMessage : ${message}\n\nMerci !`;
-  window.location.href=`mailto:mathigodefroid6@gmail.com?subject=${encodeURIComponent("Nouvelle commande Print3D")}&body=${encodeURIComponent(body)}`;
+  window.location.href=`mailto:mathisgodefroid6@gmail.com?subject=${encodeURIComponent("Nouvelle commande Print3D")}&body=${encodeURIComponent(body)}`;
 });
 document.getElementById("year").textContent=new Date().getFullYear();
 renderProducts();renderCart();
